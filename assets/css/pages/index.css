@@ -27,6 +27,13 @@
     color: #fff
 }
 
+.home .pinned-label {
+    margin-right: 6px;
+    color: #a54a28;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
 
 @media (max-width:50em) {
   .home .collapsed .icon-bar {

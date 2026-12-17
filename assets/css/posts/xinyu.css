@@ -1,0 +1,89 @@
+.xinyu-letter .article-content {
+    color: #273e42;
+    font: 18px/1.9 "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+}
+
+.xinyu-letter .article-content img {
+    display: block;
+    height: auto;
+    margin: 1.5em auto;
+}
+
+.xinyu-letter .letter-question {
+    text-align: right;
+    font: 16px/1.65 "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.xinyu-letter .letter-question img {
+    margin: 0 0 8px auto;
+    border-radius: 6px;
+}
+
+.xinyu-letter .letter-question p {
+    display: inline-block;
+    padding: .6em 1em;
+    text-align: left;
+    color: #4f321f;
+    background: #fbe9dc;
+    border-radius: 1.3em;
+}
+
+.xinyu-letter .letter-byline {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: .6em;
+    margin-bottom: 1.5em;
+    border-bottom: 1px solid #d6bb90;
+    font: 15px/1.5 "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.xinyu-letter .article-content h2,
+.xinyu-letter .article-content h3 {
+    font-size: 1.35em;
+    line-height: 1.55;
+    color: #124e53;
+    border: 0;
+    padding: 0;
+}
+
+.xinyu-letter .article-content blockquote {
+    border-color: #c78d45;
+    color: #15575b;
+}
+
+.xinyu-letter .article-content hr {
+    background: #d6bb90;
+    height: 1px;
+    margin: 2em auto;
+    width: 32%;
+}
+
+.xinyu-letter .letter-paper {
+    background: #fff8ea;
+    padding: 1.5em clamp(1em, 5vw, 2.5em);
+    border-block: 3px double #d6bb90;
+    margin: 1.5em 0;
+}
+
+.xinyu-letter .letter-paper h3 {
+    margin-top: 0;
+}
+
+.xinyu-letter .letter-signature {
+    text-align: right;
+    margin-bottom: 0;
+}
+
+.xinyu-letter .letter-ending {
+    margin-top: 1em;
+    font-size: 1.5em;
+    color: #a83d22;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 50em) {
+    .xinyu-letter .article-content {
+        font-size: 17px;
+    }
+}
