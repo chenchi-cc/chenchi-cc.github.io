@@ -1,6 +1,7 @@
-<h3>My Popular Repositories</h3>
-{% if site.github.public_repositories != null %}
-{% assign repos = site.github.public_repositories | sort: "stargazers_count" | reverse%}
+<h3>我的开源项目</h3>
+{% if site.github.public_repositories %}
+{% assign repos = site.github.public_repositories | where_exp: "repo", "repo.fork != true" | sort: "stargazers_count" | reverse %}
+{% endif %}
 {% for repo in repos | limit: site.side_bar_repo_limit %}
 <a href="{{ repo.html_url }}" target="_blank" class="card text-center">
     <div class="thumbnail">
@@ -30,5 +31,10 @@
         </div>
     </div>
 </a>
+{% else %}
+<ul>
+    {% for project in site.data.links %}
+    <li><a href="{{ project.url }}">{{ project.name }}</a></li>
+    {% endfor %}
+</ul>
 {% endfor %}
-{% endif %}

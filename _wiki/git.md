@@ -119,15 +119,15 @@ git commit -m "init commit"
 **添加 submodule**
 
 ```
-git submodule add git@github.com:philsquared/Catch.git Catch
+git submodule add git@github.com:chenchi-cc/data-warehouse-etl-framework.git etl
 ```
 
 这会在仓库根目录下生成如下 .gitmodules 文件并 clone 该 submodule 到本地。
 
 ```
-[submodule "Catch"]
-path = Catch
-url = git@github.com:philsquared/Catch.git
+[submodule "etl"]
+path = etl
+url = git@github.com:chenchi-cc/data-warehouse-etl-framework.git
 ```
 
 **更新 submodule**
@@ -147,7 +147,7 @@ git submodule update --remote
 在 .gitmodules 中删除对应 submodule 的信息，然后使用如下命令删除子模块所有文件：
 
 ```
-git rm --cached Catch
+git rm --cached etl
 ```
 
 **clone 仓库时拉取 submodule**
@@ -289,7 +289,7 @@ git reset 5234ab MainActivity.java
 ### 设置全局 hooks
 
 ```sh
-git config --global core.hooksPath C:/Users/mazhuang/git-hooks
+git config --global core.hooksPath C:/Users/chenchi/git-hooks
 ```
 
 然后把对应的 hooks 文件放在最后一个参数指定的目录即可。
@@ -498,7 +498,7 @@ git config --global core.ignorecase false
 
 gitk 很方便，但是在 Mac 系统下默认显示很模糊，影响体验。
 
-根据网上搜索的结果，解决方法有两种，我采用第一种解决，第二种未尝试。
+下面列出两种针对旧版 macOS 的处理方法。
 
 方法一：
 

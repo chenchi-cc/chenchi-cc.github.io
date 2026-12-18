@@ -1,5 +1,8 @@
-- name: DarrenChan陈驰（博客园）
-  url: https://www.cnblogs.com/darrenchan
+- name: 数仓 ETL 框架
+  url: https://github.com/chenchi-cc/data-warehouse-etl-framework
 
-- name: 码志
-  url: http://mazhuang.org
+- name: 数据归因分析框架
+  url: https://github.com/chenchi-cc/data-attribution-analysis-framework
+
+- name: Spring AI 示例
+  url: https://github.com/chenchi-cc/springAiProject

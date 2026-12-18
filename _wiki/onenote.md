@@ -2,7 +2,7 @@
 layout: wiki
 title: OneNote
 categories: Tools
-description: 我最常用的跨平台笔记软件。
+description: OneNote 跨平台快捷键与模板设置。
 keywords: OneNote, GTD
 ---
 

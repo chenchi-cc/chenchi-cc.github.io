@@ -6,21 +6,9 @@ description: 一份简明的 Markdown 笔记与教程
 keywords: Markdown, VSCode
 ---
 
-为部门内知识分享准备的素材，记录了 Markdown 的优点、应用场景和编辑工具，介绍了标准语法与扩展语法，以及一些应用 Markdown 的奇技淫巧。个人使用 Markdown 的经验持续补充中，最新完整版请参见
+这篇笔记用博客文章、GitHub 项目和数据开发中的例子，演示 Markdown 的常用写法。每个例子都可以在源文件里对照查看。
 
-<https://github.com/mzlogin/markdown-intro>
-
----
-
-自从 2014 年左右接触到 Markdown 以来，对它的使用就一发而不可收拾。从最开始使用它在 GitHub Pages 里写博客，到用它编辑项目的 README 文件，再到撰写开发文档，编辑微信公众号文章和邮件内容等等，这期间也见证了它在各类平台和网站上的普及和被原生支持，可以说，Markdown 如今已经渗透了我在技术和网络活动的方方面面，成为了我撰写文本文档的首选。
-
-那么首先我们一起来看一下它的「定义」：
-
-> Markdown 是一种轻量级标记语言，创始人为 John Gruber。它允许人们「使用易读易写的纯文本格式编写文档，然后转换成有效的 XHTML（或者 HTML）文档」。——维基百科
-
-本文档的目的不在于面面俱到地介绍 Markdown，只是作为我对其理解的笔记整理，希望能同时帮助一些对 Markdown 感兴趣的人快速上手，或是作为一个工具，供对其已经有所了解的人在需要时参考。
-
-接下来请随我一起深入了解这门并不神秘的实用标记语言。
+[查看这篇文章的 Markdown 源文件](https://github.com/chenchi-cc/chenchi-cc.github.io/blob/master/_posts/2025-01-01-markdown-intro.md) · [常用语法速查]({{ '/wiki/markdown/' | relative_url }})
 
 **目录**
 
@@ -51,7 +39,7 @@ keywords: Markdown, VSCode
 
     V2EX、光谷社区
 
-个人感觉比较遗憾的一点是各平台可能采用不同语言实现的 Markdown 解析引擎，或采用同一解析引擎的不同版本，而且可能有不同程度的定制与扩展，这导致在不同平台上使用 Markdown 写作时体验并不完全一致。不过幸好对于大家公认的一些标准语法，各家都是支持的。
+各平台使用的 Markdown 解析器和扩展语法有所不同。写好表格、公式或流程图后，可以在发布平台上预览一次。
 
 ### 编辑工具
 
@@ -246,41 +234,41 @@ Markdown 支持行内式链接和引用式链接。
 **Markdown：**
 
 ```
-行内式 [博客](https://mazhuang.org "我的个人博客") 链接，带 title。
+行内式 [博客](https://chenchi-cc.github.io/ "我的个人博客") 链接，带 title。
 
-行内式 [GitHub](https://github.com/mzlogin) 链接。
+行内式 [GitHub](https://github.com/chenchi-cc) 链接。
 
 引用式 [博客][1] 链接。
 
 引用式 [GitHub][2] 链接，带 title。
 
-[1]: https://mazhuang.org
-[2]: https://github.com/mzlogin "我的 GitHub 主页"
+[1]: https://chenchi-cc.github.io/
+[2]: https://github.com/chenchi-cc "我的 GitHub 主页"
 ```
 
 **预览效果：**
 
-行内式 [博客](https://mazhuang.org "我的个人博客") 链接，带 title。
+行内式 [博客](https://chenchi-cc.github.io/ "我的个人博客") 链接，带 title。
 
-行内式 [GitHub](https://github.com/mzlogin) 链接。
+行内式 [GitHub](https://github.com/chenchi-cc) 链接。
 
 引用式 [博客][1] 链接。
 
 引用式 [GitHub][2] 链接，带 title。
 
-[1]: https://mazhuang.org
-[2]: https://github.com/mzlogin "我的 GitHub 主页"
+[1]: https://chenchi-cc.github.io/
+[2]: https://github.com/chenchi-cc "我的 GitHub 主页"
 
 **对应 HTML：**
 
 ```html
-<p>行内式 <a href="https://mazhuang.org" title="我的个人博客">博客</a> 链接，带 title。</p>
+<p>行内式 <a href="https://chenchi-cc.github.io/" title="我的个人博客">博客</a> 链接，带 title。</p>
 
-<p>行内式 <a href="https://github.com/mzlogin">GitHub</a> 链接。</p>
+<p>行内式 <a href="https://github.com/chenchi-cc">GitHub</a> 链接。</p>
 
-<p>引用式 <a href="https://mazhuang.org">博客</a> 链接。</p>
+<p>引用式 <a href="https://chenchi-cc.github.io/">博客</a> 链接。</p>
 
-<p>引用式 <a href="https://github.com/mzlogin" title="我的 GitHub 主页">GitHub</a> 链接，带 title。</p>
+<p>引用式 <a href="https://github.com/chenchi-cc" title="我的 GitHub 主页">GitHub</a> 链接，带 title。</p>
 ```
 
 ### 图片
@@ -290,17 +278,17 @@ Markdown 支持行内式链接和引用式链接。
 **Markdown：**
 
 ```
-![Alt text](https://mazhuang.org/favicon.ico "favicon")
+![Alt text](https://chenchi-cc.github.io/favicon.ico "favicon")
 ```
 
 **预览效果：**
 
-![Alt text](https://mazhuang.org/favicon.ico "favicon")
+![Alt text](https://chenchi-cc.github.io/favicon.ico "favicon")
 
 **对应 HTML：**
 
 ```html
-<img src="https://mazhuang.org/favicon.ico" alt="Alt text" title="favicon">
+<img src="https://chenchi-cc.github.io/favicon.ico" alt="Alt text" title="favicon">
 ```
 
 ### 列表
@@ -430,17 +418,17 @@ Markdown 标记语言的目的不是替代 HTML，也不是发明一种更便捷
 
 **Markdown：**
 
-    | 编号  | 姓名（左） | 年龄（右） | 性别（中） |
+    | 编号  | 任务（左） | 耗时（右） | 状态（中） |
     | ----- | :--------  | ---------: | :------:   |
-    | 0     | 张三       | 28         | 男         |
-    | 1     | 李四       | 29         | 男         |
+    | 0     | 数据同步   | 28 秒      | 成功         |
+    | 1     | 指标汇总   | 29 秒      | 成功         |
 
 **预览效果：**
 
-| 编号  | 姓名（左） | 年龄（右） | 性别（中） |
+| 编号  | 任务（左） | 耗时（右） | 状态（中） |
 | ----- | :--------  | ---------: | :------:   |
-| 0     | 张三       | 28         | 男         |
-| 1     | 李四       | 29         | 男         |
+| 0     | 数据同步   | 28 秒      | 成功         |
+| 1     | 指标汇总   | 29 秒      | 成功         |
 
 **对应 HTML：**
 
@@ -449,23 +437,23 @@ Markdown 标记语言的目的不是替代 HTML，也不是发明一种更便捷
   <thead>
     <tr>
       <th>编号</th>
-      <th align="left">姓名（左）</th>
-      <th align="right">年龄（右）</th>
-      <th align="center">性别（中）</th>
+      <th align="left">任务（左）</th>
+      <th align="right">耗时（右）</th>
+      <th align="center">状态（中）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>0</td>
-      <td align="left">张三</td>
-      <td align="right">28</td>
-      <td align="center">男</td>
+      <td align="left">数据同步</td>
+      <td align="right">28 秒</td>
+      <td align="center">成功</td>
     </tr>
     <tr>
       <td>1</td>
-      <td align="left">李四</td>
-      <td align="right">29</td>
-      <td align="center">男</td>
+      <td align="left">指标汇总</td>
+      <td align="right">29 秒</td>
+      <td align="center">成功</td>
     </tr>
   </tbody>
 </table>
@@ -499,14 +487,6 @@ Markdown 标记语言的目的不是替代 HTML，也不是发明一种更便捷
 </ul>
 ```
 
-如果是在 GitHub / GitLab 的 Issue 里，会附赠任务完成比例提示效果：
-
-![task list 1](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/task-list-1.png)
-
-还可以直接在网页上拖动调整顺序，勾选和取消勾选。
-
-![task list 2](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/task-list-2.png)
-
 ### 删除线
 
 **Markdown：**
@@ -534,21 +514,21 @@ Markdown 标记语言的目的不是替代 HTML，也不是发明一种更便捷
 ```
 https://github.com
 
-<example@gmail.com>
+<chenchi.darren@gmail.com>
 ```
 
 **预览效果：**
 
 https://github.com
 
-<example@gmail.com>
+<chenchi.darren@gmail.com>
 
 **对应 HTML：**
 
 ```html
 <p><a href="https://github.com">https://github.com</a></p>
 
-<p><a href="mailto:example@gmail.com">example@gmail.com</a></p>
+<p><a href="mailto:chenchi.darren@gmail.com">chenchi.darren@gmail.com</a></p>
 ```
 
 ### emoji
@@ -575,64 +555,32 @@ https://github.com
 </p>
 ```
 
-## 奇技淫巧
+## 图表和公式
 
-脑洞清奇的工程师们还发掘了很多使用 Markdown 的方法，大部分都是引入第三方 JavaScript 插件来实现。对这部分我只做简述，对其中的部分功能比如作图等，还是推荐用专门的可视化工具去做。
+本站的 [Markdown 维基]({{ '/wiki/markdown/' | relative_url }}) 演示了流程图、时序图和公式。给文章启用相应的渲染脚本后，可以直接在正文里写图表。
 
-### 画流程图和时序图
+### 从数据源到报表
 
-有部分网站和编辑器实现了对 Markdown 里流程图和时序图的支持，比如我们使用的项目管理工具 TAPD 的在线编辑器，还有 VSCode + 插件 Markdown Preview Enhanced 等。
+例如，在文章头部设置 `mermaid: true`，再用下面的片段描述一条离线数据链路。
 
-以我们使用的项目管理工具 TAPD 的在线编辑器为例：
-
-![流程图](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/tapd-markdown-flowchart.png)
-
-![时序图](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/tapd-markdown-seq.png)
+```html
+<div class="mermaid">
+graph LR
+  A[业务日志] --> B[离线明细表]
+  B --> C[按天汇总]
+  C --> D[数据报表]
+</div>
+```
 
 ### 插入数学公式
 
-仍然以 TAPD 为例：
+文章头部设置 `mathjax: true` 后，可以用 LaTeX 记录计算公式。例如，下面的表达式表示一组数的算术平均值。
 
-![数学公式](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/tapd-markdown-math.png)
-
-应该是利用 JavaScript 支持了 LaTeX 公式语法。
-
-### 用 Markdown 做 PPT
-
-有专门的工具 [Marp](https://github.com/yhatt/marp)，另外使用 VSCode + 插件 Markdown Preview Enhanced 也可以实现。
-
-### 用 Markdown 写微信公众号
-
-可以将公众号素材用 Markdown 编辑好后，贴到在线排版工具以后，复制到公众号编辑器里即可。有多种页面主题和代码主题可选择。
-
-我维护的工具地址：<https://md.mazhuang.org>
-
-![微信公众号](https://raw.githubusercontent.com/mzlogin/markdown-intro/master/assets/wechat-markdown.png)
-
-### 更多
-
-想象力丰富的工程师们还扩展了很多基于 Markdown 的玩法，包括但不限于：
-
-* 自动生成 / 更新 Table of Contents
-* 流程图 / 时序图
-* 制作幻灯片
-* 集成 PlantUML / GraphViz 的能力
-* 导出 HTML / PDF / 电子书
-* ...
-
-以上功能基本都可以用 VSCode + 插件 Markdown Preview Enhanced 实现。
-
-另外可以参考我以前的一篇博客 [关于 Markdown 的一些奇技淫巧](https://mazhuang.org/2017/09/01/markdown-odd-skills/)。
+```tex
+$$\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i$$
+```
 
 ## 参考
 
-* [Markdown: Syntax - DARING FIREBALL](https://daringfireball.net/projects/markdown/syntax)
-* [Markdown - 维基百科](https://zh.wikipedia.org/wiki/Markdown)
-* [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-* [关于 Markdown 的一些奇技淫巧](https://mazhuang.org/2017/09/01/markdown-odd-skills/)
-
----
-
-欢迎关注我的微信公众号，接收 markdown-intro 最新动态。
-
-<div align="center"><img width="192px" height="192px" src="https://mazhuang.org/assets/images/qrcode.jpg"/></div>
+* [GitHub Flavored Markdown 规范](https://github.github.com/gfm/)
+* [本站的中文技术笔记排版约定]({{ '/wiki/chinese-copywriting-guidelines/' | relative_url }})

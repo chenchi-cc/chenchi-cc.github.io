@@ -1,4 +1,8 @@
-{% if site.url contains 'mazhuang.org' %}
-<h3>欢迎关注我的微信公众号</h3>
-<img style="border:1px solid #dddddd;height:192px;width:192px" src="{{ site.url }}/assets/images/qrcode.jpg" alt="闷骚的程序员" />
+{% if page.menu == '关于' %}
+<div class="mobile-hidden">
+  <h3>我的 GitHub</h3>
+  <a href="https://github.com/{{ site.github_username }}">
+    <img width="164" height="164" src="{{ '/assets/images/qrcode.jpg' | relative_url }}" alt="扫码访问 {{ site.github_username }} 的 GitHub 主页">
+  </a>
+</div>
 {% endif %}

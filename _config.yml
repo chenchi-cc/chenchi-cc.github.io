@@ -6,9 +6,9 @@ url: https://chenchi-cc.github.io
 date_format: "ordinal"
 title: DarrenChan陈驰
 subtitle: "致力于成为精通大数据、后台开发和算法的全栈架构师"
-description: "陈驰的技术博客"
-keywords: Java, 大数据, 机器学习
-timezone: Asia/Beijing
+description: "陈驰（DarrenChan）的个人博客，记录数据仓库、实时计算、后端开发、算法和在上海的生活。"
+keywords: 陈驰, DarrenChan, chenchi-cc, 数据仓库, Spark, Flink, Java, 算法
+timezone: Asia/Shanghai
 encoding: "utf-8"
 side_bar_repo_limit: 8
 
@@ -17,9 +17,9 @@ side_bar_repo_limit: 8
 # ---------------- #
 author: DarrenChan陈驰
 organization: 博客园
-organization_url: https://www.cnblogs.com/DarrenChan
+organization_url: https://www.cnblogs.com/DarrenChan/
 github_username: chenchi-cc
-location: 北京, 中国
+location: 上海, 中国
 email: chenchi.darren@gmail.com
 
 # ---------------- #
@@ -81,25 +81,21 @@ collections:
         output: true
         permalink: /wiki/:path/
 
-repository: mzlogin/mzlogin.github.io
+repository: chenchi-cc/chenchi-cc.github.io
 
 # ---------------- #
 #      Comments    #
 # ---------------- #
 # support provider: disqus, gitment, gitalk
 comments_provider: gitalk
-# !!!重要!!! 请修改下面这些信息为你自己申请的
-# !!!Important!!! Please modify infos below to yours
-# https://disqus.com
 disqus:
-    username: 
-# https://imsun.net/posts/gitment-introduction/
+    username:
 gitment:
-    owner: mzlogin
+    owner: chenchi-cc
     repo: blog-comments
     oauth:
-        client_id: d2e1cbbd298958076462
-        client_secret: b42a4178e5fd4a7cf63189ef4b1453b05c375709
+        client_id:
+        client_secret:
 # https://github.com/gitalk/gitalk#install
 gitalk:
     owner: chenchi-cc
@@ -122,4 +118,4 @@ simple_jekyll_search:
 #    Analytics     #
 # ---------------- #
 google:
-    analytics_id: UA-80669434-1
+    analytics_id:
